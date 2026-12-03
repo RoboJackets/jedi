@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e2603012cd6cd4730e5f67c2b5363c38",
+    "content-hash": "a7564aea0b2ca7b4544f2db125b113ba",
     "packages": [
         {
             "name": "ans-group/laravel-health-check",
@@ -1955,16 +1955,16 @@
         },
         {
             "name": "kelvinmo/simplejwt",
-            "version": "v1.1.3",
+            "version": "v1.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kelvinmo/simplejwt.git",
-                "reference": "2c1a1ec892198d911672fecbe000df3cfb364a06"
+                "reference": "bd9abf29514b0af29905d94609cbf429eaad95c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kelvinmo/simplejwt/zipball/2c1a1ec892198d911672fecbe000df3cfb364a06",
-                "reference": "2c1a1ec892198d911672fecbe000df3cfb364a06",
+                "url": "https://api.github.com/repos/kelvinmo/simplejwt/zipball/bd9abf29514b0af29905d94609cbf429eaad95c1",
+                "reference": "bd9abf29514b0af29905d94609cbf429eaad95c1",
                 "shasum": ""
             },
             "require": {
@@ -1977,7 +1977,7 @@
                 "consolidation/robo": "^4.0 || ^5.0",
                 "phlak/semver": "^5.0 || ^6.0",
                 "phpstan/phpstan": "^2.0.1",
-                "phpunit/phpunit": "^9.6.33 || ^10.5.63 || ^11.5.50"
+                "phpunit/phpunit": "^9.6.38 || ^10.5.63 || ^11.5.50 || ^12.5.43 || ^13.4.5"
             },
             "suggest": {
                 "ext-sodium": "Provides support for OKP (X25519/Ed25519) keys",
@@ -2008,10 +2008,10 @@
             ],
             "support": {
                 "issues": "https://github.com/kelvinmo/simplejwt/issues",
-                "source": "https://github.com/kelvinmo/simplejwt/tree/v1.1.3"
+                "source": "https://github.com/kelvinmo/simplejwt/tree/v1.1.5"
             },
-            "time": "2026-08-29T02:35:40+00:00",
-            "published-time": "2026-08-29T02:38:59+00:00"
+            "time": "2026-12-02T21:31:36+00:00",
+            "published-time": "2026-12-02T21:32:58+00:00"
         },
         {
             "name": "laravel/framework",
