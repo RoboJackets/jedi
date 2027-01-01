@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "96c4004ed03a5d60edcb67244f7dabee",
+    "content-hash": "8faf3d63968c739d796b07625807545e",
     "packages": [
         {
             "name": "ans-group/laravel-health-check",
@@ -8951,16 +8951,16 @@
         },
         {
             "name": "baer-software/larabeacon",
-            "version": "v3.3.1",
+            "version": "v3.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/A-Baer/LaraBeacon.git",
-                "reference": "83bedb1b6688d7387d4ead8a71c62ce398086ee6"
+                "reference": "4c59afaf77c9d678a90789af5102bac039973353"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/A-Baer/LaraBeacon/zipball/83bedb1b6688d7387d4ead8a71c62ce398086ee6",
-                "reference": "83bedb1b6688d7387d4ead8a71c62ce398086ee6",
+                "url": "https://api.github.com/repos/A-Baer/LaraBeacon/zipball/4c59afaf77c9d678a90789af5102bac039973353",
+                "reference": "4c59afaf77c9d678a90789af5102bac039973353",
                 "shasum": ""
             },
             "require": {
@@ -9047,8 +9047,8 @@
                 "issues": "https://github.com/A-Baer/LaraBeacon/issues",
                 "source": "https://github.com/A-Baer/LaraBeacon"
             },
-            "time": "2026-10-19T11:14:38+00:00",
-            "published-time": "2026-10-19T11:14:46+00:00"
+            "time": "2026-12-28T14:17:29+00:00",
+            "published-time": "2026-12-28T14:19:22+00:00"
         },
         {
             "name": "composer/pcre",
